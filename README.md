@@ -6,19 +6,20 @@
 
 | Total Problems | Topics |
 |---|---|
-| 5 | 8 |
+| 6 | 9 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [brute force](#brute-force) (2)
-- [constructive algorithms](#constructive-algorithms) (2)
+- [constructive algorithms](#constructive-algorithms) (3)
+- [data structures](#data-structures) (1)
 - [dp](#dp) (1)
-- [greedy](#greedy) (3)
+- [greedy](#greedy) (4)
 - [implementation](#implementation) (1)
 - [math](#math) (2)
-- [sortings](#sortings) (1)
+- [sortings](#sortings) (2)
 - [strings](#strings) (1)
 
 ---
@@ -34,8 +35,15 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1348B | [Phoenix and Beauty](https://codeforces.com/contest/1348/problem/B) | 1400 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/1348/B%20-%20Phoenix%20and%20Beauty/solution.cpp) |
 | 2263B | [Min Matrices](https://codeforces.com/contest/2263/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/2263/B%20-%20Min%20Matrices/solution.cpp) |
 | 2277B | [Sequence Decreasing](https://codeforces.com/contest/2277/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/2277/B%20-%20Sequence%20Decreasing/solution.cpp) |
+
+### data structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1348B | [Phoenix and Beauty](https://codeforces.com/contest/1348/problem/B) | 1400 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/1348/B%20-%20Phoenix%20and%20Beauty/solution.cpp) |
 
 ### dp
 
@@ -47,6 +55,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1348B | [Phoenix and Beauty](https://codeforces.com/contest/1348/problem/B) | 1400 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/1348/B%20-%20Phoenix%20and%20Beauty/solution.cpp) |
 | 1380C | [Create The Teams](https://codeforces.com/contest/1380/problem/C) | 1400 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/1380/C%20-%20Create%20The%20Teams/solution.cpp) |
 | 1594C | [Make Them Equal](https://codeforces.com/contest/1594/problem/C) | 1200 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/1594/C%20-%20Make%20Them%20Equal/solution.cpp) |
 | 2277B | [Sequence Decreasing](https://codeforces.com/contest/2277/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/2277/B%20-%20Sequence%20Decreasing/solution.cpp) |
@@ -68,6 +77,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1348B | [Phoenix and Beauty](https://codeforces.com/contest/1348/problem/B) | 1400 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/1348/B%20-%20Phoenix%20and%20Beauty/solution.cpp) |
 | 1380C | [Create The Teams](https://codeforces.com/contest/1380/problem/C) | 1400 | [C++20 (GCC 13-64)](https://github.com/Lucky-007-coder/dsa-and-cloud-journey/blob/HEAD/1380/C%20-%20Create%20The%20Teams/solution.cpp) |
 
 ### strings
